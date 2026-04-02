@@ -1,11 +1,15 @@
 const express = require('express');
-const connectDB = require('./config/db');
-require('dotenv').config();
+const db = require('./config/db');
 const app = express();
-connectDB();
+const router = require('./router/Students');
+db()
 app.use(express.json());
+
+app.use('/api/students', router);
 app.get('/', (req, res) => {
-    res.send('Mongo + express connected successfully')
+    res.send('MongoDB connection successful')
+})
+
+app.listen(process.env.PORT, () => {
+    console.log(`server is running on ${process.env.PORT}`)
 });
-app.use('/api/courses', require('./routes/courses'));
-app.listen(process.env.PORT, () => console.log(`Server is running on port ${process.env.PORT}`));

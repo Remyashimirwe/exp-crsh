@@ -1,13 +1,25 @@
-# Express
-welcome to Express crash course and we are updating the course so that it is more easy to understand,
-we are also adding new features to the course so that it is more interactive and engaging
-## How to use this course
-you can first clone this repo and then run the following commands in the terminal `git clone repo_url`
+**SCENARIO 1 — Student Management System (CRUD + Validation)**
+**Difficulty:** Beginner → Intermediate  
+**Goal:** Build a full CRUD API for managing students.
 
-`npm install`
+### Requirements:
+- Connect Express.js to MongoDB
+- Create a `Student` model with:
+    - `name` (required)
+    - `email` (unique)
+    - `course`
+    - `createdAt`
+- Implement routes:
+    - `POST /students` → Add student
+    - `GET /students` → Get all
+    - `GET /students/:id` → Get one
+    - `PUT /students/:id` → Update
+    - `DELETE /students/:id` → Remove
+- Validate email format
+- Return proper error messages
 
-`node server.js`
+### Bonus:
+- Add pagination
+- Add search by name
 
-Star the repository if it provided the help to your journey
-
-
+---
